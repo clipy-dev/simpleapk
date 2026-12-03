@@ -1,0 +1,54 @@
+{
+  "name": "simpleapk",
+  "version": "0.1.0",
+  "description": "A lightweight, open-source CLI tool to build, sign, and analyze Android APKs without Android Studio",
+  "main": "src/index.js",
+  "bin": {
+    "simpleapk": "./bin/simpleapk.js"
+  },
+  "scripts": {
+    "start": "node bin/simpleapk.js",
+    "test": "node --test src/**/*.test.js",
+    "lint": "eslint src/",
+    "format": "prettier --write src/"
+  },
+  "keywords": [
+    "android",
+    "apk",
+    "build",
+    "cli",
+    "gradle",
+    "kotlin",
+    "java",
+    "signing",
+    "mobile",
+    "sdk"
+  ],
+  "author": "clipy-dev",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clipy-dev/simpleapk.git"
+  },
+  "homepage": "https://github.com/clipy-dev/simpleapk",
+  "bugs": {
+    "url": "https://github.com/clipy-dev/simpleapk/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.3.0",
+    "ora": "^8.1.0",
+    "yaml": "^2.5.0",
+    "semver": "^7.6.0",
+    "adm-zip": "^0.5.10"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "prettier": "^3.3.0"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+*.tgz
+.DS_Store
+Thumbs.db
+*.log
+.env
+coverage/
+.idea/
+.vscode/
+*.swp
+*.swo
